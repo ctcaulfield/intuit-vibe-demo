@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Mailchimp</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/performance-intelligence-widget.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <header class="top-nav">
+        <div class="nav-left">
+            <img src="Mailchimp-Logo.png" alt="Mailchimp Logo" class="logo">
+        </div>
+        <div class="nav-center">
+            <div class="search-container">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" placeholder="Search..." class="search-input">
+            </div>
+        </div>
+        <div class="nav-right">
+            <span class="live-help">• Live expert help</span>
+            <button class="btn-primary">Create email</button>
+            <div class="user-profile">
+                <i class="fas fa-user-circle"></i>
+                <div class="notification-badge">6</div>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-create">
+                <button class="btn-primary">Create</button>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li class="nav-item active">
+                        <div class="nav-item-left">
+                            <i class="fas fa-home"></i>
+                            <span>Home</span>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <div class="nav-item-left">
+                            <i class="fas fa-bullhorn"></i>
+                            <span>Campaigns</span>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <div class="nav-item-left">
+                            <i class="fas fa-cog"></i>
+                            <span>Automations</span>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <div class="nav-item-left">
+                            <i class="fas fa-sms"></i>
+                            <span>SMS</span>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <div class="nav-item-left">
+                            <i class="fas fa-file-alt"></i>
+                            <span>Forms</span>
+                        </div>
+                        <span class="beta-badge">Beta</span>
+                    </li>
+                    <li class="nav-item">
+                        <div class="nav-item-left">
+                            <i class="fas fa-users"></i>
+                            <span>Audience</span>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <div class="nav-item-left">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Analytics</span>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <div class="nav-item-left">
+                            <i class="fas fa-globe"></i>
+                            <span>Website</span>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <div class="nav-item-left">
+                            <i class="fas fa-folder"></i>
+                            <span>Content</span>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <div class="nav-item-left">
+                            <i class="fas fa-th"></i>
+                            <span>Integrations</span>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <div class="page-header">
+                <h1>Home</h1>
+                <div class="header-actions">
+                    <button class="btn-secondary">Quick actions <i class="fas fa-chevron-down"></i></button>
+                </div>
+            </div>
+
+            <!-- Date Range Selector -->
+            <div class="date-range-section">
+                <div class="date-range-container">
+                    <label>Date range</label>
+                    <div class="date-selector">
+                        <span>Last 30 days</span>
+                        <i class="fas fa-calendar"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Performance Intelligence Widget -->
+            <div id="performanceIntelligenceWidget">
+                <!-- Fallback content while loading -->
+                <section class="performance-intelligence-widget">
+                    <div class="widget-header">
+                        <div class="header-left">
+                            <h2 class="widget-title">
+                                <i class="fas fa-brain"></i>
+                                Performance Intelligence
+                            </h2>
+                            <p class="widget-subtitle">AI-powered insights to optimize your campaigns</p>
+                        </div>
+                    </div>
+                    <div class="widget-content">
+                        <div class="insights-container">
+                            <div class="insights-grid">
+                                <!-- Optimal Send Time Insight -->
+                                <div class="insight-card" data-type="optimization">
+                                    <div class="card-border" style="border-left-color: #0d6efd"></div>
+                                    <div class="card-header">
+                                        <div class="card-title-row">
+                                            <h3 class="card-title">Optimal Send Time Opportunity</h3>
+                                            <button class="dismiss-btn" title="Dismiss">
+                                                <i class="fas fa-times"></i>
+                                            </button>
+                                        </div>
+                                        <div class="confidence-badge confidence-high" style="color: #198754">
+                                            <i class="fas fa-check-circle"></i>
+                                            High Confidence
+                                        </div>
+                                    </div>
+                                    <div class="card-content">
+                                        <p class="insight-description">Your Tuesday campaigns perform 23% better than average</p>
+                                        <p class="insight-reasoning">
+                                            <i class="fas fa-lightbulb"></i>
+                                            Analysis of your last 90 days shows Tuesday 10 AM consistently delivers higher engagement
+                                        </p>
+                                        <div class="impact-metric">
+                                            <span class="impact-label">Expected Impact:</span>
+                                            <span class="impact-value">$340 additional monthly revenue</span>
+                                        </div>
+                                    </div>
+                                    <div class="card-actions">
+                                        <button class="action-btn primary">
+                                            Schedule Next Campaign
+                                            <i class="fas fa-arrow-right"></i>
+                                        </button>
+                                        <button class="action-btn secondary">
+                                            Details
+                                            <i class="fas fa-chevron-down"></i>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- Audience Fatigue Alert -->
+                                <div class="insight-card" data-type="urgent">
+                                    <div class="card-border" style="border-left-color: #dc3545"></div>
+                                    <div class="card-header">
+                                        <div class="card-title-row">
+                                            <h3 class="card-title">Audience Fatigue Detected</h3>
+                                            <button class="dismiss-btn" title="Dismiss">
+                                                <i class="fas fa-times"></i>
+                                            </button>
+                                        </div>
+                                        <div class="confidence-badge confidence-high" style="color: #198754">
+                                            <i class="fas fa-check-circle"></i>
+                                            High Confidence
+                                        </div>
+                                    </div>
+                                    <div class="card-content">
+                                        <p class="insight-description">Open rates declined 18% in the last 2 weeks</p>
+                                        <p class="insight-reasoning">
+                                            <i class="fas fa-lightbulb"></i>
+                                            Frequency analysis shows your audience may be experiencing email fatigue
+                                        </p>
+                                        <div class="impact-metric">
+                                            <span class="impact-label">Expected Impact:</span>
+                                            <span class="impact-value">Preventing 25% further decline</span>
+                                        </div>
+                                    </div>
+                                    <div class="card-actions">
+                                        <button class="action-btn primary">
+                                            Adjust Frequency
+                                            <i class="fas fa-arrow-right"></i>
+                                        </button>
+                                        <button class="action-btn secondary">
+                                            Details
+                                            <i class="fas fa-chevron-down"></i>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- Revenue Growth Opportunity -->
+                                <div class="insight-card" data-type="optimization">
+                                    <div class="card-border" style="border-left-color: #0d6efd"></div>
+                                    <div class="card-header">
+                                        <div class="card-title-row">
+                                            <h3 class="card-title">Revenue Growth Opportunity</h3>
+                                            <button class="dismiss-btn" title="Dismiss">
+                                                <i class="fas fa-times"></i>
+                                            </button>
+                                        </div>
+                                        <div class="confidence-badge confidence-medium" style="color: #fd7e14">
+                                            <i class="fas fa-check-circle"></i>
+                                            Medium Confidence
+                                        </div>
+                                    </div>
+                                    <div class="card-content">
+                                        <p class="insight-description">Improving click rate by 1% could generate $450/month</p>
+                                        <p class="insight-reasoning">
+                                            <i class="fas fa-lightbulb"></i>
+                                            Based on your current conversion rate and average order value
+                                        </p>
+                                        <div class="impact-metric">
+                                            <span class="impact-label">Expected Impact:</span>
+                                            <span class="impact-value">$450 monthly revenue increase</span>
+                                        </div>
+                                    </div>
+                                    <div class="card-actions">
+                                        <button class="action-btn primary">
+                                            Optimize Content
+                                            <i class="fas fa-arrow-right"></i>
+                                        </button>
+                                        <button class="action-btn secondary">
+                                            Details
+                                            <i class="fas fa-chevron-down"></i>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- Industry Benchmark -->
+                                <div class="insight-card" data-type="optimization">
+                                    <div class="card-border" style="border-left-color: #0d6efd"></div>
+                                    <div class="card-header">
+                                        <div class="card-title-row">
+                                            <h3 class="card-title">Above Industry Average</h3>
+                                            <button class="dismiss-btn" title="Dismiss">
+                                                <i class="fas fa-times"></i>
+                                            </button>
+                                        </div>
+                                        <div class="confidence-badge confidence-high" style="color: #198754">
+                                            <i class="fas fa-check-circle"></i>
+                                            High Confidence
+                                        </div>
+                                    </div>
+                                    <div class="card-content">
+                                        <p class="insight-description">Your performance exceeds retail benchmarks by 15%</p>
+                                        <p class="insight-reasoning">
+                                            <i class="fas fa-lightbulb"></i>
+                                            Compared to industry average of 18% open rate, you're at 20.7%
+                                        </p>
+                                        <div class="impact-metric">
+                                            <span class="impact-label">Expected Impact:</span>
+                                            <span class="impact-value">Maintain competitive advantage</span>
+                                        </div>
+                                    </div>
+                                    <div class="card-actions">
+                                        <button class="action-btn primary">
+                                            View Benchmarks
+                                            <i class="fas fa-arrow-right"></i>
+                                        </button>
+                                        <button class="action-btn secondary">
+                                            Details
+                                            <i class="fas fa-chevron-down"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Email Performance Section -->
+            <section class="email-performance">
+                <div class="section-header">
+                    <h2>Email performance <i class="fas fa-info-circle"></i></h2>
+                    <p>Compared to last 30 days</p>
+                </div>
+                
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-label">Click rate</div>
+                        <div class="metric-value">0%</div>
+                        <div class="metric-change">—</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-label">Open rate</div>
+                        <div class="metric-value">0%</div>
+                        <div class="metric-change">—</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-label">Clicks per unique opens</div>
+                        <div class="metric-value">0%</div>
+                        <div class="metric-change">—</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-label">Unsubscribed</div>
+                        <div class="metric-value">0</div>
+                        <div class="metric-change">—</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Two Column Layout -->
+            <div class="content-grid">
+                <!-- Left Column -->
+                <div class="left-column">
+                    <!-- Audience Section -->
+                    <section class="audience-section">
+                        <div class="section-header">
+                            <h2>Audience <i class="fas fa-info-circle"></i></h2>
+                            <a href="#" class="link-button">See dashboard <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                        
+                        <div class="audience-stats">
+                            <div class="stat-item">
+                                <div class="stat-label">Current contacts</div>
+                                <div class="stat-value">556</div>
+                                <div class="stat-change">0%</div>
+                                <div class="stat-comparison">Compared to last 30 days</div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- What's New Section -->
+                    <section class="whats-new">
+                        <h2>What's new</h2>
+                        <div class="news-item">
+                            <div class="news-badge">New</div>
+                            <button class="news-close">×</button>
+                            <div class="news-content">
+                                <h3>Add SMS to your next campaign</h3>
+                                <p>Accelerate your growth by seamlessly integrating SMS with your email, automations, and social campaigns.</p>
+                                <button class="explore-btn">Explore now</button>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Right Column -->
+                <div class="right-column">
+                    <!-- Recent Campaign Performance -->
+                    <section class="recent-campaigns">
+                        <div class="section-header">
+                            <h2>Recent campaign performance <i class="fas fa-info-circle"></i></h2>
+                            <a href="#" class="link-button">See all campaigns <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                        
+                        <div class="campaign-list">
+                            <div class="campaign-item">
+                                <div class="campaign-info">
+                                    <div class="campaign-name">January Disability Connect...</div>
+                                    <div class="campaign-type">Regular email</div>
+                                </div>
+                                <div class="campaign-recipients">
+                                    255
+                                    <i class="fas fa-copy"></i>
+                                </div>
+                                <div class="campaign-actions">
+                                    <i class="fas fa-ellipsis-h"></i>
+                                </div>
+                            </div>
+                            <div class="campaign-item">
+                                <div class="campaign-info">
+                                    <div class="campaign-name">January Disability Connect...</div>
+                                    <div class="campaign-type">Regular email</div>
+                                </div>
+                                <div class="campaign-recipients">
+                                    129
+                                    <i class="fas fa-copy"></i>
+                                </div>
+                                <div class="campaign-actions">
+                                    <i class="fas fa-ellipsis-h"></i>
+                                </div>
+                            </div>
+                            <div class="campaign-item">
+                                <div class="campaign-info">
+                                    <div class="campaign-name">August Disability Connect</div>
+                                    <div class="campaign-type">Regular email</div>
+                                </div>
+                                <div class="campaign-recipients">
+                                    199
+                                    <i class="fas fa-copy"></i>
+                                </div>
+                                <div class="campaign-actions">
+                                    <i class="fas fa-ellipsis-h"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Recommended Section -->
+                    <section class="recommended">
+                        <h2>Recommended for you</h2>
+                        <div class="recommendation-card">
+                            <div class="recommendation-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <div class="recommendation-content">
+                                <h3>Grow your audience with Mailchimp's mobile app</h3>
+                                <p>Add contacts to your Mailchimp audience no matter where you are. Easily scan information from a business card or import your address book directly.</p>
+                                <div class="recommendation-actions">
+                                    <button class="btn-outline">See how it works</button>
+                                    <button class="btn-text">Dismiss</button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Include widget dependencies -->
+    <script src="js/utils/mockData.js"></script>
+    <script src="js/services/InsightsService.js"></script>
+    <script src="js/components/PerformanceIntelligenceWidget.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
