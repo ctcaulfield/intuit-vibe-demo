@@ -22,7 +22,7 @@ This demo showcases a Performance Intelligence Widget that transforms Mailchimp 
 
 ## 🚀 Demo
 
-**Live Demo:** [View the Performance Intelligence Widget in action](#)
+**Live Demo:** [View the Performance Intelligence Widget in action](https://www.caulfield.io/intuit-vibe-demo/)
 
 The widget appears prominently at the top of the Mailchimp dashboard, positioned after the date range selector to maximize visibility and impact.
 
